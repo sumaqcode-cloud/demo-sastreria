@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sastrería El Arte">
+  <rect width="64" height="64" rx="14" fill="#5c1b24"/>
+  <rect x="5.5" y="5.5" width="53" height="53" rx="10" fill="none" stroke="#c9a227" stroke-opacity=".55" stroke-width="1"/>
+  <g fill="none" stroke="#e6d3a0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 27V21a4 4 0 1 1 4 4"/>
+    <path d="M32 27 13 39h38L32 27Z"/>
+  </g>
+  <circle cx="32" cy="27" r="1.6" fill="#c9a227"/>
+</svg>
