@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:url" content="https://demo-sastreria.sumaqcode-8e8.workers.dev/">
+    <meta property="og:title" content="Sastrería El Arte | Trajes y vestidos a medida en Arequipa">
+    <meta property="og:description" content="Trajes de novio, vestidos de ceremonia, camisas y accesorios confeccionados a mano en nuestro taller del Cercado. Desde 1990.">
+    <meta property="og:image" content="https://demo-sastreria.sumaqcode-8e8.workers.dev/assets/og-share.jpg">
+    <meta property="og:image:width" content="640">
+    <meta property="og:image:height" content="400">
+    <meta name="twitter:card" content="summary_large_image">
     <title>Sastrería El Arte | Trajes y vestidos a medida en Arequipa</title>
     <meta name="description" content="Sastrería a medida en Arequipa desde 1990. Trajes de novio, vestidos de ceremonia, camisas y accesorios confeccionados a mano. Agenda tu medición sin costo.">
     <meta name="theme-color" content="#5c1b24">
-    <link rel="canonical" href="https://elarte.pe/">
 
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="es_PE">
-    <meta property="og:site_name" content="Sastrería El Arte">
-    <meta property="og:title" content="Sastrería El Arte | Trajes y vestidos a medida en Arequipa">
-    <meta property="og:description" content="Trajes de novio, vestidos de ceremonia, camisas y accesorios confeccionados a mano en nuestro taller del Cercado. Desde 1990.">
-    <meta property="og:image" content="https://elarte.pe/assets/images/hero/hero.jpg">
-    <meta property="og:url" content="https://elarte.pe/">
-    <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
     <link rel="apple-touch-icon" href="assets/logo/favicon.svg">
@@ -56,6 +57,8 @@
         ]
     }
     </script>
+    <link rel="stylesheet" href="css/ubicacion.css">
+    <style>.demo-credit{opacity:.85}.demo-credit a{text-decoration:underline;text-underline-offset:2px}</style>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -88,7 +91,7 @@
                 <a href="#trajes">Colección</a>
                 <a href="#proceso">Proceso</a>
                 <a href="#contacto">Contacto</a>
-                <a class="nav-cta" href="#" data-whatsapp="order">Agendar cita</a>
+                <a class="nav-cta" href="https://wa.me/51945625991" target="_blank" rel="noopener" data-whatsapp="order">Agendar cita</a>
             </nav>
         </div>
     </header>
@@ -103,7 +106,7 @@
                     <p class="hero-copy">Trajes, vestidos de ceremonia y camisas confeccionados a mano en nuestro taller del Cercado. El estilo es tu mejor presentación.</p>
                     <div class="hero-actions">
                         <a href="#trajes" class="button button-primary">Ver la colección</a>
-                        <a href="#" class="button button-outline" data-whatsapp="order">Agendar medición</a>
+                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-outline" data-whatsapp="order">Agendar medición</a>
                     </div>
                     <ul class="hero-trust">
                         <li><strong data-years>36</strong><span>años de oficio</span></li>
@@ -321,8 +324,24 @@
             </div>
         </section>
 
-        <section class="map-section" aria-label="Ubicación del taller">
-            <div class="map-container" id="map-wrap"></div>
+        <section class="loc-section" id="ubicacion" aria-labelledby="ubicacion-title">
+            <div class="container loc-grid">
+                <div class="loc-info">
+                    <p class="eyebrow">Cómo llegar</p>
+                    <h2 id="ubicacion-title">Tu prueba, en nuestro taller</h2>
+                    <p class="loc-lead">Tomamos medidas y hacemos las pruebas con cita, para atenderte sin apuros.</p>
+                    <ul class="loc-list">
+                        <li><span class="loc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><strong>Dirección</strong><span data-config="address">Calle Mercaderes 345, Cercado</span></div></li>
+                        <li><span class="loc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Horario</strong><span data-config="scheduleSummary">Lun – Vie: 9:00 a 19:30</span></div></li>
+                        <li><span class="loc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><strong>Citas</strong><span>Reserva tu hora de prueba por WhatsApp</span></div></li>
+                    </ul>
+                    <div class="loc-actions">
+                        <a class="button button-primary" data-map-link href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Mercaderes+345%2C+Cercado%2C+Per%C3%BA" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+                        <a class="button button-outline" href="https://wa.me/51945625991?text=Hola%2C%20quiero%20saber%20c%C3%B3mo%20llegar%20a%20Sastrer%C3%ADa%20El%20Arte" target="_blank" rel="noopener noreferrer">Escríbenos</a>
+                    </div>
+                </div>
+                <div class="loc-map" id="map-wrap"></div>
+            </div>
         </section>
     </main>
 
@@ -358,13 +377,13 @@
         </div>
         <div class="footer-bottom">
             <div class="container footer-bottom-inner">
-                <p>&copy; <span id="current-year"></span> <span data-config="businessName">Sastrería El Arte</span>. Todos los derechos reservados.</p>
-                <p class="footer-credit">Diseñado por <a href="https://sumaqcode.studio" rel="noopener">Sumaq Code Studio</a></p>
+                <p>&copy; <span id="current-year"></span> <span data-config="businessName">Sastrería El Arte</span>. Negocio ficticio de demostración.</p>
+                <p class="footer-credit demo-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20sastrer%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p>
             </div>
         </div>
     </footer>
 
-    <a class="wa-float" href="#" data-whatsapp="general" aria-label="Escríbenos por WhatsApp">
+    <a class="wa-float" href="https://wa.me/51945625991" target="_blank" rel="noopener" data-whatsapp="general" aria-label="Escríbenos por WhatsApp">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
     </a>
 
