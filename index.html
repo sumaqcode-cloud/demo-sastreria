@@ -23,10 +23,11 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/portada.css">
 
     <script type="application/ld+json">
     {
@@ -38,7 +39,7 @@
         "telephone": "+51 945 625 991",
         "email": "atencion@elarte.pe",
         "priceRange": "S/ 120 – S/ 2 500",
-        "image": "https://elarte.pe/assets/images/hero/hero.jpg",
+        "image": "https://elarte.pe/assets/images/hero/maniquies.webp",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Calle Mercaderes 345",
@@ -99,14 +100,13 @@
 
     <main id="contenido">
         <section class="hero">
-            <div class="container hero-grid">
-                <div class="hero-content">
-                    <p class="eyebrow">Vestuario de autor · Arequipa</p>
-                    <h1>Viste la <em>excelencia.</em></h1>
-                    <p class="hero-copy">Trajes, vestidos de ceremonia y camisas confeccionados a mano en nuestro taller del Cercado. El estilo es tu mejor presentación.</p>
+            <div class="taller">
+                <div class="taller-texto">
+                    <h1>Hecho a tu medida, en el Cercado.</h1>
+                    <p class="hero-copy">Trajes, vestidos de ceremonia y camisas cortados y cosidos a mano. Te tomamos las medidas en el taller o vamos a tu casa.</p>
                     <div class="hero-actions">
-                        <a href="#trajes" class="button button-primary">Ver la colección</a>
-                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-outline" data-whatsapp="order">Agendar medición</a>
+                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button sas-btn" data-whatsapp="order">Agendar medición</a>
+                        <a href="#trajes" class="sas-link">Ver la colección</a>
                     </div>
                     <ul class="hero-trust">
                         <li><strong data-years>36</strong><span>años de oficio</span></li>
@@ -114,14 +114,11 @@
                         <li><strong>4.9/5</strong><span>valoración de clientes</span></li>
                     </ul>
                 </div>
-
-                <div class="hero-media">
-                    <img src="assets/images/hero/hero.jpg" alt="Cliente con traje de sastrería a medida en el taller de El Arte" width="1000" height="1500" fetchpriority="high">
-                    <div class="hero-badge">
-                        <span>Hecho a mano</span>
-                        <strong>Desde 1990</strong>
-                    </div>
-                </div>
+                <div class="cinta" aria-hidden="true"><span>10</span><span>20</span><span>30</span><span>40</span><span>50</span><span>60</span><span>70</span><span>80</span><span>90</span><span>100</span><span>110</span><span>120</span><span>130</span><span>140</span><span>150</span></div>
+                <picture class="taller-foto">
+                    <source media="(max-width: 760px)" srcset="assets/images/hero/maniquies-900.webp">
+                    <img src="assets/images/hero/maniquies.webp" alt="Sacos de tweed a medida en maniquíes dentro del taller" width="1600" height="1164" fetchpriority="high">
+                </picture>
             </div>
         </section>
 
@@ -378,7 +375,7 @@
         <div class="footer-bottom">
             <div class="container footer-bottom-inner">
                 <p>&copy; <span id="current-year"></span> <span data-config="businessName">Sastrería El Arte</span>. Negocio ficticio de demostración.</p>
-                <p class="footer-credit demo-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20sastrer%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p>
+                <p class="footer-credit demo-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20sastrer%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a> · <a href="creditos.html">Créditos fotográficos</a></p>
             </div>
         </div>
     </footer>
